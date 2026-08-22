@@ -1,0 +1,36 @@
+# Gradle
+.gradle
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android Studio / IntelliJ
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Build outputs
+*.apk
+*.aab
+*.dex
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+outputs/
+
+# Room exported schemas (regenerate on build)
+/app/schemas/
+
+# Kotlin
+.kotlin/

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MVI Todo</string>
+
+    <!-- List screen -->
+    <string name="add_task_hint">Add a task…</string>
+    <string name="add">Add</string>
+    <string name="filter_all">All</string>
+    <string name="filter_active">Active</string>
+    <string name="filter_completed">Completed</string>
+    <string name="tasks_total">%1$d tasks</string>
+    <string name="active_count">%1$d active</string>
+    <string name="completed_count">%1$d completed</string>
+    <string name="empty_all">No tasks yet. Add one above!</string>
+    <string name="empty_active">No active tasks. Nice work!</string>
+    <string name="empty_completed">No completed tasks yet.</string>
+
+    <!-- Actions -->
+    <string name="delete">Delete</string>
+    <string name="undo">Undo</string>
+    <string name="task_deleted">Task deleted</string>
+    <string name="task_added">Task added</string>
+    <string name="edit">Edit</string>
+
+    <!-- Edit screen -->
+    <string name="edit_task">Edit task</string>
+    <string name="save">Save</string>
+    <string name="back">Back</string>
+    <string name="task_saved">Task saved</string>
+    <string name="title_label">Title</string>
+    <string name="error_empty_title">Task title cannot be empty</string>
+    <string name="content_description_checkbox">Toggle completion</string>
+    <string name="content_description_delete">Delete task</string>
+</resources>
