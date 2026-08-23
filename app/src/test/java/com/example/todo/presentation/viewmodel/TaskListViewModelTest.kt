@@ -14,7 +14,6 @@ import com.example.todo.presentation.contract.TaskListIntent
 import com.example.todo.presentation.contract.TaskUiModel
 import com.example.todo.presentation.contract.toDomain
 import com.example.todo.util.MainDispatcherRule
-import io.mockk.any
 import io.mockk.coEvery
 import io.mockk.coJustRun
 import io.mockk.coVerify
