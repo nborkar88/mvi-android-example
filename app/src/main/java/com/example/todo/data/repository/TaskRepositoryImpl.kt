@@ -45,7 +45,9 @@ class TaskRepositoryImpl @Inject constructor(
 
     override suspend fun deleteTask(task: Task) = dao.delete(task.toEntity())
 
-    override suspend fun restoreTask(task: Task) = dao.insert(task.toEntity())
+    override suspend fun restoreTask(task: Task) {
+        dao.insert(task.toEntity())
+    }
 
     override suspend fun updateTask(id: Long, title: String) {
         val entity = dao.getById(id) ?: return
